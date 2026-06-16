@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "yang-weibo-book-notes": {
+      "source": "tianyayu6/yang-weibo-book-notes",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "b84b79472ff421f2a686666c6d1d9e0d68ac0c59681360b47fa18d4fab8e8d22"
+    }
+  }
+}
